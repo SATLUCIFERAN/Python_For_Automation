@@ -1,0 +1,91 @@
+date,description,amount,account,category
+2025-04-03,WALMART,-432.16,credit,Groceries
+2025-04-04,SHOPEE,-324.64,credit,Shopping
+2025-04-05,STARBUCKS,-441.87,credit,Coffee
+2025-04-06,PIZZA HUT,-347.98,card_braavos,Misc
+2025-04-08,RENT,269.48,card_braavos,Housing
+2025-04-09,MORTGAGE,-16.06,bank_winterfell,Housing
+2025-04-09,MORTGAGE,-109.83,card_braavos,Housing
+2025-04-09,TESCO,-296.36,checking,Groceries
+2025-04-12,ELECTRIC,-399.34,bank_winterfell,Utilities
+2025-04-12,SPOTIFY,-50.36,card_braavos,Subscriptions
+2025-04-13,PIZZA HUT,-247.63,bank_winterfell,Misc
+2025-04-13,TESCO,261.39,bank_winterfell,Groceries
+2025-04-13,CAFE WINTERFELL,-372.35,checking,Coffee
+2025-04-13,NETFLIX,311.81,vault_essos,Subscriptions
+2025-04-14,UBER,-276.15,bank_winterfell,Transport
+2025-04-14,WALMART,-54.99,dragon_savings,Groceries
+2025-04-15,MORTGAGE,136.56,checking,Housing
+2025-04-17,WATER,-259.75,credit,Utilities
+2025-04-18,SPOTIFY,-11.28,card_braavos,Subscriptions
+2025-04-20,UBER,-354.43,card_braavos,Transport
+2025-04-21,LAZADA,-249.93,card_braavos,Shopping
+2025-04-25,LAZADA,-431.92,checking,Shopping
+2025-05-04,PIZZA HUT,-402.54,dragon_savings,Misc
+2025-05-05,SHOPEE,-17.55,card_braavos,Shopping
+2025-05-05,NETFLIX,-206.39,dragon_savings,Subscriptions
+2025-05-06,RENT,59.56,dragon_savings,Housing
+2025-05-09,SPOTIFY,-81.42,bank_winterfell,Subscriptions
+2025-05-09,WALMART,-6.98,bank_winterfell,Groceries
+2025-05-09,LAZADA,-179.91,card_braavos,Shopping
+2025-05-10,RENT,-187.95,dragon_savings,Housing
+2025-05-12,RENT,-300.27,bank_winterfell,Housing
+2025-05-12,SHOPEE,-393.98,checking,Shopping
+2025-05-13,SPOTIFY,-168.74,bank_winterfell,Subscriptions
+2025-05-14,HOSPITAL,243.05,card_braavos,Misc
+2025-05-14,WALMART,53.53,dragon_savings,Groceries
+2025-05-15,MORTGAGE,-260.14,vault_essos,Housing
+2025-05-16,MORTGAGE,391.59,bank_winterfell,Housing
+2025-05-18,STARBUCKS,-90.26,bank_winterfell,Coffee
+2025-05-18,TESCO,-249.42,card_braavos,Groceries
+2025-05-18,STARBUCKS,-242.18,card_braavos,Coffee
+2025-05-18,NETFLIX,-49.92,credit,Subscriptions
+2025-05-19,AMAZON,-412.7,credit,Shopping
+2025-05-19,UBER,-481.28,vault_essos,Transport
+2025-05-19,ELECTRIC,-197.43,vault_essos,Utilities
+2025-05-19,UBER,456.29,vault_essos,Transport
+2025-05-21,LAZADA,-423.86,checking,Shopping
+2025-05-21,PIZZA HUT,93.0,credit,Misc
+2025-05-22,NETFLIX,-372.59,checking,Subscriptions
+2025-05-22,CAFE WINTERFELL,-420.9,dragon_savings,Coffee
+2025-05-23,UBER,-92.36,card_braavos,Transport
+2025-05-27,NETFLIX,-391.56,bank_winterfell,Subscriptions
+2025-05-27,CAFE WINTERFELL,-338.2,bank_winterfell,Coffee
+2025-05-27,CAFE WINTERFELL,90.01,credit,Coffee
+2025-05-30,STARBUCKS,-67.67,dragon_savings,Coffee
+2025-05-31,HOSPITAL,-270.89,vault_essos,Misc
+2025-06-02,CAFE WINTERFELL,52.16,bank_winterfell,Coffee
+2025-06-02,AMAZON,446.16,dragon_savings,Shopping
+2025-06-03,ELECTRIC,-282.8,bank_winterfell,Utilities
+2025-06-04,TESCO,-282.44,checking,Groceries
+2025-06-04,STARBUCKS,-443.47,dragon_savings,Coffee
+2025-06-04,AMAZON,-342.86,dragon_savings,Shopping
+2025-06-04,TESCO,-176.54,dragon_savings,Groceries
+2025-06-07,AMAZON,299.27,checking,Shopping
+2025-06-07,LAZADA,-403.87,credit,Shopping
+2025-06-07,NETFLIX,-70.99,credit,Subscriptions
+2025-06-07,WALMART,-475.98,vault_essos,Groceries
+2025-06-10,NETFLIX,-143.25,vault_essos,Subscriptions
+2025-06-11,TESCO,-332.16,dragon_savings,Groceries
+2025-06-12,UBER,38.32,bank_winterfell,Transport
+2025-06-12,NETFLIX,-28.77,card_braavos,Subscriptions
+2025-06-12,TESCO,220.13,checking,Groceries
+2025-06-12,LAZADA,-314.19,credit,Shopping
+2025-06-12,AMAZON,136.61,dragon_savings,Shopping
+2025-06-13,SPOTIFY,-136.88,credit,Subscriptions
+2025-06-15,AMAZON,43.01,credit,Shopping
+2025-06-15,TESCO,62.83,dragon_savings,Groceries
+2025-06-17,AMAZON,-221.64,checking,Shopping
+2025-06-18,MORTGAGE,-440.41,dragon_savings,Housing
+2025-06-19,TESCO,175.29,credit,Groceries
+2025-06-19,PIZZA HUT,-149.94,dragon_savings,Misc
+2025-06-21,LAZADA,222.92,credit,Shopping
+2025-06-21,UBER,-337.6,vault_essos,Transport
+2025-06-23,WATER,-348.77,card_braavos,Utilities
+2025-06-23,UBER,397.03,dragon_savings,Transport
+2025-06-24,ELECTRIC,389.62,credit,Utilities
+2025-06-26,UBER,-56.66,bank_winterfell,Transport
+2025-06-27,NETFLIX,-392.67,bank_winterfell,Subscriptions
+2025-06-27,SPOTIFY,-99.23,checking,Subscriptions
+2025-06-27,AMAZON,-117.63,dragon_savings,Shopping
+2025-06-30,STARBUCKS,89.06,credit,Coffee

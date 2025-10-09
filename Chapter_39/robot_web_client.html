@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Robot API Web Client</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    #chat-history{overflow-y:auto}
+    #chat-history::-webkit-scrollbar{width:8px}
+    #chat-history::-webkit-scrollbar-thumb{background:#9ca3af;border-radius:4px}
+    #chat-history::-webkit-scrollbar-track{background:#e5e7eb}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,sans-serif}
+  </style>
+</head>
+<body class="bg-gray-100 h-full flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl shadow-2xl w-full max-w-lg h-full md:h-[85vh] flex flex-col overflow-hidden">
+    <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white p-4 text-center">
+      <h1 class="text-xl font-bold">🤖 Robot Cloud Interface</h1>
+      <p class="text-sm opacity-90">Connected to Python API at 127.0.0.1:5000</p>
+    </header>
+
+    <div id="chat-history" class="flex-grow p-4 space-y-4">
+      <div class="flex justify-start">
+        <div class="max-w-md p-3 rounded-xl shadow bg-gray-200 text-gray-800">
+          Hello! I am the robot API. Try: 'Tell me the time' or 'Save a note about the web client.'
+        </div>
+      </div>
+    </div>
+
+    <!-- NO FORM HERE -> nothing can submit the page -->
+    <div class="p-4 border-t border-gray-200 flex items-center gap-2">
+      <div id="loading" class="hidden animate-spin rounded-full h-5 w-5 border-b-2 border-blue-500"></div>
+      <input id="cmd" type="text" placeholder="Type your command here..."
+             class="flex-grow p-3 border border-gray-300 rounded-l-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500"/>
+      <button id="send" type="button"
+              class="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-r-xl font-semibold shadow">
+        Send
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const API_URL = "http://127.0.0.1:5000/api/command";
+    const historyEl = document.getElementById("chat-history");
+    const inputEl = document.getElementById("cmd");
+    const sendBtn = document.getElementById("send");
+    const loadingEl = document.getElementById("loading");
+
+    function addBubble(text, who){
+      const wrap = document.createElement("div");
+      wrap.className = `flex ${who==='user'?'justify-end':'justify-start'}`;
+      const b = document.createElement("div");
+      b.className = `max-w-md p-3 rounded-xl shadow ${
+        who==='user'?'bg-blue-600 text-white rounded-br-none':'bg-gray-200 text-gray-800 rounded-tl-none'}`;
+      b.textContent = text || " ";
+      wrap.appendChild(b); historyEl.appendChild(wrap);
+      historyEl.scrollTop = historyEl.scrollHeight;
+    }
+    function setBusy(on){ loadingEl.classList.toggle("hidden", !on); inputEl.disabled = on; sendBtn.disabled = on; }
+
+    async function sendMessage(){
+      const q = inputEl.value.trim();
+      addBubble(q, 'user');
+      inputEl.value = "";
+      setBusy(true);
+      try{
+        const res = await fetch(API_URL, {
+          method:"POST", headers:{"Content-Type":"application/json"},
+          body: JSON.stringify({query:q})
+        });
+        if(res.ok){ const data = await res.json(); addBubble(data.response, 'robot'); }
+        else if(res.status===400){ const e = await res.json(); addBubble(`[HTTP 400] ${e.message}`, 'robot'); }
+        else if(res.status===500){ addBubble("[HTTP 500] Server error.", 'robot'); }
+        else { addBubble(`[HTTP ${res.status}]`, 'robot'); }
+      }catch(e){ addBubble("[Connection Error] Is api_server.py running?", 'robot'); }
+      finally{ setBusy(false); inputEl.focus(); }
+    }
+
+    sendBtn.addEventListener("click", sendMessage);
+    inputEl.addEventListener("keydown", e => { if(e.key==="Enter"){ e.preventDefault(); sendMessage(); }});
+  </script>
+</body>
+</html>

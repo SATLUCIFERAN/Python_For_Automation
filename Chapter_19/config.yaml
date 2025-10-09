@@ -1,0 +1,4 @@
+version: 1.0
+active: true
+source_file: products.csv
+destination_file: products.json

@@ -1,0 +1,32 @@
+date,description,amount,account
+2025-01-12,HOSPITAL,186.45,vault_essos
+2025-01-02,MORTGAGE,-243.69,card_braavos
+2025-01-29,UBER,323.85,checking
+2025-01-28,AMAZON,-366.42,credit
+2025-01-20,SPOTIFY,-489.42,credit
+2025-01-03,WALMART,177.28,card_braavos
+2025-01-07,STARBUCKS,-47.1,vault_essos
+2025-01-31,SHOPEE,10.14,checking
+2025-01-04,UBER,-129.47,card_braavos
+2025-01-17,AMAZON,-287.72,bank_winterfell
+2025-01-03,WATER,438.03,card_braavos
+2025-01-21,PIZZA HUT,-213.36,vault_essos
+2025-01-07,UBER,-451.47,credit
+2025-01-20,UBER,-118.7,credit
+2025-01-30,ELECTRIC,284.25,checking
+2025-01-09,ELECTRIC,50.92,dragon_savings
+2025-01-30,SHOPEE,-194.38,bank_winterfell
+2025-01-15,NETFLIX,101.79,dragon_savings
+2025-01-11,SHOPEE,61.34,credit
+2025-01-02,STARBUCKS,-247.61,checking
+2025-01-01,CAFE WINTERFELL,353.5,dragon_savings
+2025-01-28,LAZADA,359.62,card_braavos
+2025-01-13,RENT,-37.29,vault_essos
+2025-01-12,NETFLIX,-436.27,checking
+2025-01-21,CAFE WINTERFELL,-20.1,credit
+2025-01-06,TESCO,447.13,card_braavos
+2025-01-21,RENT,-447.4,credit
+2025-01-11,PIZZA HUT,-155.75,credit
+2025-01-25,SPOTIFY,67.71,checking
+2025-01-23,HOSPITAL,-389.98,dragon_savings
+2025-01-29,WALMART,-183.24,credit

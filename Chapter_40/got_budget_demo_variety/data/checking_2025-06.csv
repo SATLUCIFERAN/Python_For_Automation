@@ -1,0 +1,36 @@
+book date,merchant,debit,account name
+2025-06-15,TESCO,62.83,dragon_savings
+2025-06-07,AMAZON,299.27,checking
+2025-06-12,LAZADA,-314.19,credit
+2025-06-19,TESCO,175.29,credit
+2025-06-02,CAFE WINTERFELL,52.16,bank_winterfell
+2025-06-23,UBER,397.03,dragon_savings
+2025-06-11,TESCO,-332.16,dragon_savings
+2025-06-12,UBER,38.32,bank_winterfell
+2025-06-24,ELECTRIC,389.62,credit
+2025-06-21,LAZADA,222.92,credit
+2025-06-04,STARBUCKS,-443.47,dragon_savings
+2025-06-10,NETFLIX,-143.25,vault_essos
+2025-06-23,WATER,-348.77,card_braavos
+2025-06-19,PIZZA HUT,-149.94,dragon_savings
+2025-06-15,AMAZON,43.01,credit
+2025-06-30,STARBUCKS,89.06,credit
+2025-06-13,SPOTIFY,-136.88,credit
+2025-06-07,NETFLIX,-70.99,credit
+2025-06-26,UBER,-56.66,bank_winterfell
+2025-06-27,NETFLIX,-392.67,bank_winterfell
+2025-06-07,WALMART,-475.98,vault_essos
+2025-06-12,TESCO,220.13,checking
+2025-06-27,AMAZON,-117.63,dragon_savings
+2025-06-04,AMAZON,-342.86,dragon_savings
+2025-06-27,SPOTIFY,-99.23,checking
+2025-06-03,ELECTRIC,-282.8,bank_winterfell
+2025-06-18,MORTGAGE,-440.41,dragon_savings
+2025-06-04,TESCO,-282.44,checking
+2025-06-04,TESCO,-176.54,dragon_savings
+2025-06-21,UBER,-337.6,vault_essos
+2025-06-07,LAZADA,-403.87,credit
+2025-06-12,NETFLIX,-28.77,card_braavos
+2025-06-12,AMAZON,136.61,dragon_savings
+2025-06-02,AMAZON,446.16,dragon_savings
+2025-06-17,AMAZON,-221.64,checking

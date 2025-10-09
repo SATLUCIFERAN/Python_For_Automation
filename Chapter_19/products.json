@@ -1,0 +1,26 @@
+[
+    {
+        "Product_ID": "P-101",
+        "Name": "Smart Coffee Mug",
+        "Price": 45.5,
+        "In_Stock": true
+    },
+    {
+        "Product_ID": "P-102",
+        "Name": "Automated Cat Feeder",
+        "Price": 89.99,
+        "In_Stock": false
+    },
+    {
+        "Product_ID": "P-103",
+        "Name": "Self-Folding Laundry Basket",
+        "Price": 120.0,
+        "In_Stock": true
+    },
+    {
+        "Product_ID": "P-104",
+        "Name": "AI-Powered Toaster",
+        "Price": 65.0,
+        "In_Stock": true
+    }
+]

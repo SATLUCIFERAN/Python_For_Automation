@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Daily Briefing</title>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3a8a, #0c4a6e);
+            color: #ffffff;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .header p {
+            margin-top: 5px;
+            font-size: 16px;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 20px 30px;
+        }
+        .section {
+            background-color: #f7f9fc;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        .section h2 {
+            margin-top: 0;
+            font-size: 20px;
+            color: #1e3a8a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+
+        .weather-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .weather-icon img {
+            width: 60px;
+            height: 60px;
+        }
+        .weather-details {
+            font-size: 16px;
+        }
+        .weather-details p {
+            margin: 5px 0;
+        }
+        .weather-temp {
+            font-size: 48px;
+            font-weight: 700;
+            color: #1e3a8a;
+            line-height: 1;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #999;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Good Morning!</h1>
+            <p>Your Daily Briefing for {{ current_date }}</p>
+        </div>
+        <div class="content">
+            <div class="section weather-section">
+                <h2>Today's Weather in {{ weather['city'] }}</h2>
+
+
+                <div class="weather-info">
+                    <div class="weather-temp">{{ weather['temperature'] }}°F</div>
+                    <div class="weather-details">
+                        <p><strong>Conditions:</strong> {{ weather['description'] }}</p>
+                        <p><strong>Humidity:</strong> {{ weather['humidity'] }}%</p>
+                        <p><strong>Wind:</strong> {{ weather['wind_speed'] }} mph</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        <div class="footer">
+            &copy; 2025 The Productivity Overlord's Toolkit.
+        </div>
+    </div>
+</body>
+</html>

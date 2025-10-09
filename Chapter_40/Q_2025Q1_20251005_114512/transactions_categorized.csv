@@ -1,0 +1,97 @@
+date,description,amount,account,category
+2025-01-01,CAFE WINTERFELL,353.5,dragon_savings,Coffee
+2025-01-02,MORTGAGE,-243.69,card_braavos,Housing
+2025-01-02,STARBUCKS,-247.61,checking,Coffee
+2025-01-03,WALMART,177.28,card_braavos,Groceries
+2025-01-03,WATER,438.03,card_braavos,Utilities
+2025-01-04,UBER,-129.47,card_braavos,Transport
+2025-01-06,TESCO,447.13,card_braavos,Groceries
+2025-01-07,UBER,-451.47,credit,Transport
+2025-01-07,STARBUCKS,-47.1,vault_essos,Coffee
+2025-01-09,ELECTRIC,50.92,dragon_savings,Utilities
+2025-01-11,PIZZA HUT,-155.75,credit,Misc
+2025-01-11,SHOPEE,61.34,credit,Shopping
+2025-01-12,NETFLIX,-436.27,checking,Subscriptions
+2025-01-12,HOSPITAL,186.45,vault_essos,Misc
+2025-01-13,RENT,-37.29,vault_essos,Housing
+2025-01-15,NETFLIX,101.79,dragon_savings,Subscriptions
+2025-01-17,AMAZON,-287.72,bank_winterfell,Shopping
+2025-01-20,SPOTIFY,-489.42,credit,Subscriptions
+2025-01-20,UBER,-118.7,credit,Transport
+2025-01-21,RENT,-447.4,credit,Housing
+2025-01-21,CAFE WINTERFELL,-20.1,credit,Coffee
+2025-01-21,PIZZA HUT,-213.36,vault_essos,Misc
+2025-01-23,HOSPITAL,-389.98,dragon_savings,Misc
+2025-01-25,SPOTIFY,67.71,checking,Subscriptions
+2025-01-28,LAZADA,359.62,card_braavos,Shopping
+2025-01-28,AMAZON,-366.42,credit,Shopping
+2025-01-29,UBER,323.85,checking,Transport
+2025-01-29,WALMART,-183.24,credit,Groceries
+2025-01-30,SHOPEE,-194.38,bank_winterfell,Shopping
+2025-01-30,ELECTRIC,284.25,checking,Utilities
+2025-01-31,SHOPEE,10.14,checking,Shopping
+2025-02-01,UBER,-484.33,checking,Transport
+2025-02-01,LAZADA,-268.59,dragon_savings,Shopping
+2025-02-02,WATER,50.74,bank_winterfell,Utilities
+2025-02-02,RENT,-239.3,vault_essos,Housing
+2025-02-09,WATER,486.08,card_braavos,Utilities
+2025-02-11,TESCO,-102.37,checking,Groceries
+2025-02-11,SHOPEE,-277.78,vault_essos,Shopping
+2025-02-12,AMAZON,-495.12,checking,Shopping
+2025-02-12,UBER,-338.62,checking,Transport
+2025-02-14,UBER,-482.49,credit,Transport
+2025-02-14,MORTGAGE,-424.05,credit,Housing
+2025-02-15,WATER,-375.55,bank_winterfell,Utilities
+2025-02-15,MORTGAGE,-263.86,dragon_savings,Housing
+2025-02-17,TESCO,109.24,bank_winterfell,Groceries
+2025-02-17,LAZADA,-249.86,dragon_savings,Shopping
+2025-02-18,LAZADA,-193.86,credit,Shopping
+2025-02-18,LAZADA,-400.8,dragon_savings,Shopping
+2025-02-20,AMAZON,-330.58,card_braavos,Shopping
+2025-02-20,UBER,-97.76,credit,Transport
+2025-02-20,LAZADA,-431.7,dragon_savings,Shopping
+2025-02-21,WATER,-491.33,card_braavos,Utilities
+2025-02-21,WALMART,196.92,dragon_savings,Groceries
+2025-02-24,HOSPITAL,-283.74,credit,Misc
+2025-02-24,SPOTIFY,-44.36,vault_essos,Subscriptions
+2025-02-25,WATER,-416.5,card_braavos,Utilities
+2025-02-28,SPOTIFY,-44.59,dragon_savings,Subscriptions
+2025-03-01,UBER,-421.89,vault_essos,Transport
+2025-03-01,ELECTRIC,-271.53,vault_essos,Utilities
+2025-03-02,SHOPEE,-125.07,checking,Shopping
+2025-03-02,WATER,483.98,credit,Utilities
+2025-03-04,ELECTRIC,41.22,card_braavos,Utilities
+2025-03-04,CAFE WINTERFELL,398.35,dragon_savings,Coffee
+2025-03-05,MORTGAGE,-403.02,dragon_savings,Housing
+2025-03-05,UBER,-43.46,vault_essos,Transport
+2025-03-08,PIZZA HUT,49.93,bank_winterfell,Misc
+2025-03-08,PIZZA HUT,-262.21,card_braavos,Misc
+2025-03-08,SPOTIFY,-14.49,vault_essos,Subscriptions
+2025-03-09,SPOTIFY,246.96,credit,Subscriptions
+2025-03-10,LAZADA,-308.23,dragon_savings,Shopping
+2025-03-10,UBER,-227.4,dragon_savings,Transport
+2025-03-12,SHOPEE,-23.93,bank_winterfell,Shopping
+2025-03-13,ELECTRIC,-255.26,dragon_savings,Utilities
+2025-03-13,MORTGAGE,-147.48,dragon_savings,Housing
+2025-03-13,TESCO,-63.97,vault_essos,Groceries
+2025-03-13,AMAZON,490.16,vault_essos,Shopping
+2025-03-14,UBER,-396.95,card_braavos,Transport
+2025-03-14,SHOPEE,-113.4,credit,Shopping
+2025-03-18,WATER,-107.04,card_braavos,Utilities
+2025-03-18,SHOPEE,-27.92,checking,Shopping
+2025-03-18,RENT,-296.44,dragon_savings,Housing
+2025-03-19,HOSPITAL,216.14,vault_essos,Misc
+2025-03-21,UBER,-10.27,dragon_savings,Transport
+2025-03-22,PIZZA HUT,-261.62,credit,Misc
+2025-03-25,TESCO,-492.81,bank_winterfell,Groceries
+2025-03-25,MORTGAGE,119.65,bank_winterfell,Housing
+2025-03-25,PIZZA HUT,151.89,vault_essos,Misc
+2025-03-26,STARBUCKS,436.2,vault_essos,Coffee
+2025-03-28,SPOTIFY,-432.96,bank_winterfell,Subscriptions
+2025-03-28,UBER,22.58,credit,Transport
+2025-03-28,PIZZA HUT,-90.82,vault_essos,Misc
+2025-03-29,WATER,-67.59,card_braavos,Utilities
+2025-03-30,SHOPEE,-297.97,bank_winterfell,Shopping
+2025-03-30,WALMART,395.65,bank_winterfell,Groceries
+2025-03-30,UBER,76.13,checking,Transport
+2025-03-31,PIZZA HUT,-450.74,dragon_savings,Misc

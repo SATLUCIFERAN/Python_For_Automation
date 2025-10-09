@@ -1,0 +1,39 @@
+transaction date,memo,transaction amount,source
+2025-10-15,UBER,287.57,checking
+2025-10-21,PIZZA HUT,233.15,card_braavos
+2025-10-10,SPOTIFY,346.0,vault_essos
+2025-10-20,LAZADA,450.41,checking
+2025-10-21,SPOTIFY,-264.06,dragon_savings
+2025-10-20,TESCO,-370.16,bank_winterfell
+2025-10-05,LAZADA,-57.86,vault_essos
+2025-10-07,TESCO,-201.33,checking
+2025-10-28,NETFLIX,260.88,bank_winterfell
+2025-10-29,SHOPEE,-491.8,vault_essos
+2025-10-07,RENT,-277.59,vault_essos
+2025-10-19,STARBUCKS,-48.06,dragon_savings
+2025-10-27,UBER,216.68,dragon_savings
+2025-10-18,CAFE WINTERFELL,311.12,dragon_savings
+2025-10-10,LAZADA,274.59,dragon_savings
+2025-10-28,PIZZA HUT,-79.57,credit
+2025-10-05,PIZZA HUT,-28.04,credit
+2025-10-10,SPOTIFY,288.06,card_braavos
+2025-10-26,RENT,-270.22,dragon_savings
+2025-10-07,ELECTRIC,461.01,dragon_savings
+2025-10-07,PIZZA HUT,231.62,card_braavos
+2025-10-21,TESCO,443.03,vault_essos
+2025-10-12,STARBUCKS,481.71,credit
+2025-10-19,TESCO,35.19,bank_winterfell
+2025-10-29,AMAZON,-177.43,checking
+2025-10-31,SHOPEE,292.9,dragon_savings
+2025-10-02,TESCO,-197.48,bank_winterfell
+2025-10-16,CAFE WINTERFELL,338.45,bank_winterfell
+2025-10-28,NETFLIX,-142.52,bank_winterfell
+2025-10-10,SPOTIFY,-95.97,bank_winterfell
+2025-10-26,WALMART,-346.81,checking
+2025-10-06,SHOPEE,322.62,checking
+2025-10-25,AMAZON,132.14,dragon_savings
+2025-10-14,ELECTRIC,41.98,credit
+2025-10-14,PIZZA HUT,-359.97,dragon_savings
+2025-10-22,TESCO,-187.59,checking
+2025-10-22,LAZADA,-159.79,card_braavos
+2025-10-13,WATER,-114.6,checking

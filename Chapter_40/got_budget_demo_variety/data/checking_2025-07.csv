@@ -1,0 +1,34 @@
+transaction date,memo,transaction amount,source
+2025-07-27,TESCO,269.56,credit
+2025-07-21,WALMART,179.14,card_braavos
+2025-07-04,PIZZA HUT,-390.95,vault_essos
+2025-07-23,SHOPEE,449.95,bank_winterfell
+2025-07-21,NETFLIX,230.11,bank_winterfell
+2025-07-31,AMAZON,-432.63,credit
+2025-07-26,LAZADA,-11.97,card_braavos
+2025-07-02,CAFE WINTERFELL,-239.67,vault_essos
+2025-07-18,RENT,-28.68,vault_essos
+2025-07-29,TESCO,-209.89,card_braavos
+2025-07-12,NETFLIX,-449.7,vault_essos
+2025-07-04,WATER,395.4,checking
+2025-07-02,RENT,-448.78,checking
+2025-07-03,WATER,48.74,bank_winterfell
+2025-07-24,PIZZA HUT,-102.49,credit
+2025-07-23,LAZADA,-72.14,dragon_savings
+2025-07-22,AMAZON,-262.09,checking
+2025-07-27,WALMART,-77.11,dragon_savings
+2025-07-18,ELECTRIC,377.31,credit
+2025-07-19,SHOPEE,-85.88,dragon_savings
+2025-07-07,RENT,396.62,vault_essos
+2025-07-03,NETFLIX,359.99,dragon_savings
+2025-07-09,HOSPITAL,113.59,checking
+2025-07-12,PIZZA HUT,53.22,dragon_savings
+2025-07-20,HOSPITAL,-479.05,vault_essos
+2025-07-03,PIZZA HUT,-41.0,vault_essos
+2025-07-06,WALMART,-89.09,card_braavos
+2025-07-10,MORTGAGE,8.95,bank_winterfell
+2025-07-07,STARBUCKS,215.78,credit
+2025-07-01,RENT,257.85,bank_winterfell
+2025-07-12,TESCO,494.97,credit
+2025-07-11,RENT,474.72,card_braavos
+2025-07-20,WATER,390.89,vault_essos
