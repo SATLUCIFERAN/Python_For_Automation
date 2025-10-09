@@ -1,7 +1,7 @@
 
-first_name = "Alex"
-last_name = "Chen"
-email_address = "alex.c@example.com"
+first_name = "Ned"
+last_name = "Stark"
+email_address = "Ned_Headless@example.com"
 welcome_message = "Welcome to the Automation Club! We're thrilled to have you."
 
 # Now let's combine these strings to create a full email draft.
